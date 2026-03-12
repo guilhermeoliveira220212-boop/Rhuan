@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Pagamento</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#2ecc71;
+text-align:center;
+color:white;
+}
+
+.container{
+margin-top:60px;
+background:#0a2a15;
+padding:30px;
+border-radius:12px;
+display:inline-block;
+}
+
+img{
+width:200px;
+background:white;
+border-radius:10px;
+}
+
+select{
+margin-top:20px;
+padding:10px;
+font-size:16px;
+}
+
+button{
+margin-top:20px;
+padding:12px;
+background:#27ae60;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Finalizar Compra</h1>
+
+<img id="imagemProduto">
+
+<h2 id="nomeProduto"></h2>
+
+<h3 id="precoProduto"></h3>
+
+<select>
+<option>Escolha a forma de pagamento</option>
+<option>Pix</option>
+<option>Cartão de Crédito</option>
+<option>Boleto</option>
+</select>
+
+<br>
+
+<button onclick="alert('Simulação de pagamento concluída!')">
+Finalizar
+</button>
+
+</div>
+
+<script>
+
+document.getElementById("nomeProduto").innerText = localStorage.getItem("produtoNome");
+
+document.getElementById("precoProduto").innerText = "R$ " + localStorage.getItem("produtoPreco");
+
+document.getElementById("imagemProduto").src = localStorage.getItem("produtoImagem");
+
+</script>
+
+</body>
+</html>
